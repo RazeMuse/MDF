@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Rojo / Roblox build output
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node / aftman / wally (in case tooling is added later)
+node_modules/
+sourcemap.json
+Packages/
+ServerPackages/
+DevPackages/
